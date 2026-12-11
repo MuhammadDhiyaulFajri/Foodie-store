@@ -1,3 +1,4 @@
+import React from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { supabase } from './supabase';
 import { ShoppingBag, Search, Plus, Minus, X, UtensilsCrossed, UserRound, LogOut, LoaderCircle } from 'lucide-react';
