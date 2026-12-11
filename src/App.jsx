@@ -1,4 +1,4 @@
-// Supabase configuration update
+// Supabase configuration update new
 import React from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { supabase } from './supabase';
